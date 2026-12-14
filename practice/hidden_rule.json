@@ -1,0 +1,21 @@
+{
+ "seed": 3156706940,
+ "terms": [
+  {
+   "term": "temp_comfort",
+   "desc": "気温19.7℃から離れるほど下がる",
+   "weight": 1.16
+  },
+  {
+   "term": "weekday_dip",
+   "desc": "曜日2（0=月）だけ下がる",
+   "weight": 0.94
+  },
+  {
+   "term": "weekend",
+   "desc": "土日に上がる",
+   "weight": 1.14
+  }
+ ],
+ "noise_sd": 0.5
+}

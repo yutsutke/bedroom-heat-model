@@ -1,0 +1,37 @@
+[
+ {
+  "round": 0,
+  "frame": [
+   "sleep"
+  ],
+  "train_rmse": 2.032,
+  "test_rmse": 2.458,
+  "test_r2": -0.85,
+  "adopted": true
+ },
+ {
+  "round": 1,
+  "frame": [
+   "(weekday>=5)",
+   "(weekday==2)",
+   "temp"
+  ],
+  "train_rmse": 0.535,
+  "test_rmse": 2.536,
+  "test_r2": -0.968,
+  "adopted": false
+ },
+ {
+  "round": 2,
+  "frame": [
+   "(weekday>=5)",
+   "(weekday==2)",
+   "temp",
+   "temp**2"
+  ],
+  "train_rmse": 0.498,
+  "test_rmse": 0.499,
+  "test_r2": 0.924,
+  "adopted": true
+ }
+]
